@@ -1,173 +1,144 @@
-# 🚀 TalentIQ – MERN-Stack Interview & Coding Platform
+# 🚀 TalentIQ – MERN Stack Interview & Coding Platform
 
-[![GitHub Repo URL](https://img.shields.io/badge/GitHub-SHAIKHANIF2004%2FTalentIQ-blue?style=flat&logo=github)](https://github.com/SHAIKHANIF2004)
-[![Technology Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20Vite-brightgreen)](https://react.dev/)
-[![Live Application](https://img.shields.io/badge/Live%20Demo-Visit%20Now-blue)](https://talent-iq-hai8.onrender.com)
+<p align="center">
+  <a href="https://github.com/JayeshRanjan123/talent-IQ">
+    <img src="https://img.shields.io/badge/GitHub-JayeshRanjan123%2Ftalent--IQ-blue?style=flat&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Stack-MERN-brightgreen" />
+  <img src="https://img.shields.io/badge/Type-Full--Stack%20Application-orange" />
+</p>
 
-A **production-ready MERN-stack interview platform** that simulates real technical interviews with **live coding, video calls, real-time chat, and automated code evaluation**. Built for developers, recruiters, and interviewers using modern, scalable technologies.
+---
+
+## 📌 Overview
+
+**TalentIQ** is a production-ready **MERN-stack interview and coding platform** designed to simulate real-world technical interviews.  
+It enables candidates and interviewers to collaborate through **live coding**, **real-time communication**, and **structured interview workflows** using modern and scalable technologies.
+
+The project focuses on delivering a hands-on interview experience similar to real company hiring processes.
 
 ---
 
 ## ✨ Key Features
 
-This platform supports **real-time technical interviews and solo coding practice**.
+TalentIQ supports both **interview simulations** and **individual coding practice**.
 
 ### 👨‍💻 For Candidates / Developers
-
-- **🔐 Secure Authentication** – Clerk-based authentication.
-- **🧑‍💻 VSCode-Powered Code Editor** – Familiar coding experience.
-- **🧩 Practice Problems Mode** – Solo coding with test cases.
-- **⚙️ Secure Code Execution** – Isolated execution environment.
-- **🎯 Auto Evaluation** – Pass/Fail based on test cases.
-- **🎉 Confetti on Success** – Instant visual feedback.
-- **💬 Real-time Chat** – Interview communication.
-- **📱 Responsive UI** – Works across all devices.
+- 🔐 Secure Authentication  
+- 🧑‍💻 VSCode-like Code Editor  
+- 🧩 Practice Problems with Test Cases  
+- ⚙️ Secure Code Execution  
+- 🎯 Automatic Evaluation (Pass/Fail)  
+- 🎉 Instant Visual Feedback  
+- 💬 Real-Time Chat  
+- 📱 Fully Responsive UI  
 
 ### 🧑‍💼 For Interviewers / Recruiters
-
-- **🎥 1-on-1 Video Interview Rooms**
-- **🔒 Room Locking** – Only two participants allowed.
-- **🔊 Mic & Camera Controls**
-- **🖥 Screen Sharing & Recording**
-- **📊 Live Dashboard Stats**
-- **🧠 Background Jobs** – Async interview workflows via Inngest.
+- 🎥 1-on-1 Interview Rooms  
+- 🔒 Controlled Room Access  
+- 🔊 Mic & Camera Controls  
+- 🖥 Screen Sharing Support  
+- 📊 Live Interview Dashboard  
+- 🧠 Background Job Processing  
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Category          | Technology                  | Description                          |
-| ----------------- | --------------------------- | ------------------------------------ |
-| **Frontend Core** | ⚛️ **React + Vite**         | Fast, modern frontend tooling.       |
-|                   | ⚡ **TanStack Query**       | Data fetching & caching.             |
-|                   | 🎨 **Tailwind CSS**         | Utility-first styling.               |
-| **Backend Core**  | 🚀 **Node.js & Express.js** | REST API & server logic.             |
-|                   | 🗄️ **MongoDB**              | NoSQL database.                      |
-| **Auth**          | 🔐 **Clerk**                | Secure authentication.               |
-| **Realtime**      | 🎥 **Stream API**           | Video, chat, and real-time features. |
-| **Async Jobs**    | 🧠 **Inngest**              | Background and event-driven tasks.   |
-| **DevOps**        | 🤖 **CodeRabbit**           | PR review & code optimization.       |
-| **Deployment**    | 🚀 **Sevalla**              | Free-tier friendly deployment.       |
+| Category | Technology | Purpose |
+|--------|-----------|--------|
+| Frontend | React + Vite | Modern UI |
+| Styling | Tailwind CSS | Utility-first styling |
+| Backend | Node.js & Express.js | REST APIs |
+| Database | MongoDB | NoSQL data |
+| Auth | Secure Auth Provider | Authentication |
+| Realtime | Realtime APIs | Chat & interviews |
+| Async Jobs | Event-driven tasks | Background processing |
+| Version Control | Git & GitHub | Source control |
+
+---
+
+## 🏗️ Project Architecture
+
+TalentIQ follows a **client–server architecture**:
+
+- **Frontend** – User interface & interaction  
+- **Backend** – APIs, authentication, logic  
+- **Database** – Secure data storage  
+
+The codebase is modular, readable, and scalable.
 
 ---
 
 ## 🚀 Quick Start Guide
 
-### Prerequisites
-
-- **Node.js** ≥ 18
-- **MongoDB**
-- **npm**
+### ✅ Prerequisites
+- Node.js (v18 or above)
+- MongoDB
+- npm
 
 ---
 
-## Installation
-
-1. **Clone the repository**
+### 📥 Installation
 
 ```bash
-git clone https://github.com/SHAIKHANIF2004/talent-IQ.git
-cd TalentIQ
-```
-
-2. **Install backend dependencies**
-
-```
+git clone https://github.com/JayeshRanjan123/talent-IQ.git
+cd talent-IQ
+Backend
 cd backend
 npm install
-```
-
-3. **Install frontend dependencies**
-
-```
+Frontend
 cd ../frontend
 npm install
-```
-
-## 🔧 Environment Setup
-
-### Backend (/backend/.env)
-
+🔧 Environment Setup
+Backend (/backend/.env)
 PORT=3000
 NODE_ENV=development
-
 DB_URL=your_mongodb_connection_url
-
-INNGEST_EVENT_KEY=your_inngest_event_key
-INNGEST_SIGNING_KEY=your_inngest_signing_key
-
-STREAM_API_KEY=your_stream_api_key
-STREAM_API_SECRET=your_stream_api_secret
-
-CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-CLERK_SECRET_KEY=your_clerk_secret_key
-
 CLIENT_URL=http://localhost:5173
-
-### Frontend (/frontend/.env)
-
-VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+Frontend (/frontend/.env)
 VITE_API_URL=http://localhost:3000/api
-VITE_STREAM_API_KEY=your_stream_api_key
-
-## ▶️ Run the Application
-
-### Start Backend
-
-```
+▶️ Run the Application
+Start Backend
 cd backend
 npm run dev
-```
-
-### Start Frontend (in a new terminal)
-
-```
+Start Frontend
 cd frontend
 npm run dev
-```
+📚 API Overview
+Public Routes – Authentication, room access
 
-## 🌐 Live Application
+Protected Routes – Code execution, interview management
 
-🚀 Experience the platform live:
+Versioned APIs – /api/v1/*
 
-👉 https://talent-iq-hai8.onrender.com
+🔮 Future Enhancements
+AI-based interview feedback
 
-## 📚 API Overview
+Interview analytics dashboard
 
-- **Public Routes:** Authentication, interview room access
-- **Protected Routes:** Code execution, room management, dashboards
-- **Versioned APIs:** `/api/v1/*`
+Interview session recordings
 
-## 🔮 Future Enhancements
+Multi-language code execution
 
-- 🤖 AI-powered interview feedback
-- 📊 Interview performance analytics
-- 📝 Interview playback & recordings
-- 🌍 Multi-language code execution support
-- 👥 Team interview rooms
+Group interview rooms
 
----
+🤝 Contributing
+Fork the repository
 
-## 🤝 Contributing
+Create a feature branch
 
-Contributions are welcome!
+Commit your changes
 
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
+Push to your branch
 
----
+Open a Pull Request
 
-## 👨‍💻 Author
+👨‍💻 Author
+Jayesh
+Full-Stack Developer (MERN)
 
-**Abdul Hanif Shaik**  
-MERN-Stack Developer
+🔗 GitHub: https://github.com/JayeshRanjan123
 
-- 📧 Email: shaikhanif2004@gmail.com
-- 🐙 GitHub: https://github.com/SHAIKHANIF2004
+⭐ If you find this project useful, feel free to star the repository!
 
----
-
-⭐ **If you like this project, don’t forget to star the repository!**
